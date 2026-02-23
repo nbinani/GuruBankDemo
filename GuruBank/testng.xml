@@ -1,0 +1,11 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="GuruBankSuite">
+
+    <test name="BankFlow">
+        <classes>
+            <class name="com.gbank.Tests.BankTest"/>
+        </classes>
+    </test>
+
+</suite>
